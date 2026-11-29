@@ -18,10 +18,15 @@ alias nv='nvim'
 alias lg='lazygit'
 alias gc='git clone'
 
+function nsl
+    nix-shell -p $argv --command fish
+end
+
 # disable ctrl i tab Commands
 function fish_user_key_bindings
     bind \ci ''
 end
+
 atuin init --disable-up-arrow fish | source
 
 export EDITOR=nvim
@@ -30,4 +35,4 @@ export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 
 # Start tmux
-# tmux
+tmux

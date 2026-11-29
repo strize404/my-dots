@@ -38,8 +38,8 @@ binds {
 
     Alt+Shift+Left                       { move-column-left; }
     Alt+Shift+Right                      { move-column-right; }
-    Alt+Shift+UP                         { move-window-up; }
-    Alt+Shift+Down                       { move-window-down; }
+    Alt+Shift+Down                       { move-column-to-workspace-down; }
+    Alt+Shift+Up                         { move-column-to-workspace-up; }
 
     // ─── Window Resize ───
     Mod+Alt+N                            { set-column-width "25%"; }
@@ -50,8 +50,13 @@ binds {
     // ─── Workspace Switching ───
     Mod+Down                            { focus-window-down; }
     Mod+Up                              { focus-window-up; }
-    Mod+Shift+Down                      { move-column-to-workspace-down; }
-    Mod+Shift+Up                        { move-column-to-workspace-up; }
+    Mod+Shift+Up                        { move-window-up; }
+    Mod+Shift+Down                      { move-window-down; }
+
+    Mod+WheelScrollDown                cooldown-ms=100 { focus-workspace-down; }
+    Mod+WheelScrollUp                  cooldown-ms=100 { focus-workspace-up; }
+    Mod+Shift+WheelScrollDown          cooldown-ms=100 { move-column-to-workspace-down; }
+    Mod+Shift+WheelScrollUp            cooldown-ms=100 { move-column-to-workspace-up; }
 
     Mod+1                               { focus-workspace 1; }
     Mod+2                               { focus-workspace 2; }
