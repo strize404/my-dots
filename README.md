@@ -1,7 +1,7 @@
 pkgs need:
 
 ```
-git lazygit neovim starship zoxide atuin fish nushell yazi tmux fzf fastfetch stow
+git lazygit neovim starship zoxide atuin fish yazi tmux fzf fastfetch stow
 ```
 
 To make fish default in arch
