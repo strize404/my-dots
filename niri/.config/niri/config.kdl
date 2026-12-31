@@ -1,6 +1,5 @@
 include "custom/mouse.kdl"
 include "custom/keybinds.kdl"
-include "custom/startup.kdl"
 include "custom/winrules.kdl"
 
 include "dms/colors.kdl"

@@ -10,7 +10,8 @@ layout {
     background-color "transparent"
 }
 
-
 window-rule {
-  open-maximized true
+    open-maximized true
 }
+
+prefer-no-csd
